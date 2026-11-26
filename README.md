@@ -62,13 +62,6 @@ O ProTrack Gerencial também é o estudo de caso do meu Trabalho de Conclusão d
 
 ---
 
-### 📌 Outros projetos
-
-- **ControlePCP** — sistema de planejamento e controle de produção (React/Next.js)
-- **Emsoft Solutions** — aplicação de campo para o agronegócio, incluindo reconstrução de app mobile em React/Expo e migração de backend legado .NET para Node.js/Fastify
-
----
-
 ### 🎓 Formação
 
 **Sistemas de Informação** — Faculdade Libertas *(em andamento)*
